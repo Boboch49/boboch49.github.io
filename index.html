@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arcade Makers — jeux et machines d'arcade DIY par Cédric Boboch</title>
+<meta name="description" content="Arcade Makers : jeux et machines d'arcade à construire soi-même. Découvrez Smash Makers, la table d'arcade motorisée, et son logiciel Smash Makers Studio.">
+<meta name="author" content="Cédric Boboch">
+<meta name="theme-color" content="#0F1115">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' blob: https://api.github.com; base-uri 'none'; form-action 'none'">
+<link rel="canonical" href="https://boboch49.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Arcade Makers">
+<meta property="og:url" content="https://boboch49.github.io/">
+<meta property="og:title" content="Smash Makers — la table d'arcade motorisée à construire soi-même">
+<meta property="og:description" content="Une vraie balle et de vraies raquettes pilotées par des moteurs. Prototype en développement signé Cédric Boboch : plans, fichiers 3D et logiciel Smash Makers Studio à télécharger.">
+<meta property="og:image" content="https://boboch49.github.io/assets/table.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="780">
+<meta property="og:image:height" content="600">
+<meta property="og:image:alt" content="Aperçu 3D de la table basse Smash Makers, écran relevé">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="pt_PT">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico">
+<link rel="preload" href="assets/outfit.woff2" as="font" type="font/woff2" crossorigin>
+<script src="boot.js"></script>
+<link rel="stylesheet" href="style.css?v=5">
+</head>
+<body>
+<a class="skip" href="#contenu"><span data-i18n="skip">Aller au contenu</span></a>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#accueil"><img data-img="logo" src="assets/logo_arcade_makers.png" alt="Arcade Makers" width="1280" height="560"></a>
+    <nav aria-label="Sections" data-i18n-label="sections">
+      <a href="#jeu" data-mirror="gameTitle">Smash Makers</a>
+      <a href="#studio"><span data-common="navStudio">Studio</span></a>
+      <a href="#projets" id="nav-projets" hidden><span data-i18n="navProjects">Projets</span></a>
+      <a href="#createur"><span data-i18n="navCreator">Créateur</span></a>
+    </nav>
+    <select id="langue" class="lang" aria-label="Langue">
+      <option value="fr" lang="fr">Français</option>
+      <option value="en" lang="en">English</option>
+      <option value="es" lang="es">Español</option>
+      <option value="de" lang="de">Deutsch</option>
+      <option value="it" lang="it">Italiano</option>
+      <option value="pt" lang="pt">Português</option>
+      <option value="nl" lang="nl">Nederlands</option>
+      <option value="pl" lang="pl">Polski</option>
+      <option value="tr" lang="tr">Türkçe</option>
+      <option value="ru" lang="ru">Русский</option>
+    </select>
+  </div>
+</header>
+
+<main id="contenu">
+
+<section id="accueil" class="hero wrap">
+  <div class="field">
+    <canvas id="terrain" aria-hidden="true"></canvas>
+    <img class="logo" data-img="logo" src="assets/logo_arcade_makers.png" alt="Logo Arcade Makers" width="1280" height="560">
+  </div>
+  <div class="intro">
+    <h1><span data-i18n="h1">Des jeux d'arcade qui bougent pour de vrai.</span></h1>
+    <div>
+      <p data-i18n="intro"><strong>Arcade Makers</strong> crée des jeux et des machines d'arcade à construire soi-même, où se mêlent mécanique, impression 3D, électronique et logiciel. Les plans et le code source sont partagés.</p>
+      <p class="actions">
+        <a class="btn cyan" href="#jeu"><span data-i18n="ctaDiscover">Découvrir Smash Makers</span></a>
+        <a class="btn" href="https://github.com/Boboch49/Smash-Makers" data-link="repo"><span data-i18n="ctaRepo">Voir le dépôt GitHub</span></a>
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="jeu" class="wrap">
+  <div class="vedette">
+    <header class="head">
+      <h2 data-common="gameTitle">Smash Makers</h2>
+      <p data-i18n="gameLead">Une table d'arcade motorisée : deux raquettes et une balle bien réelles, entraînées par des moteurs pas à pas et des aimants sous le plateau. Prototype en développement, jouable à deux ou contre l'IA.</p>
+    </header>
+    <figure class="film">
+      <video data-video="table3d" autoplay loop muted playsinline controls preload="metadata" poster="assets/table.jpg" width="780" height="600">
+        <source src="assets/table-3d.mp4" type="video/mp4">
+      </video>
+      <figcaption><span data-i18n="table3dCaption">Aperçu 3D du meuble table basse Smash Makers</span></figcaption>
+    </figure>
+  </div>
+
+  <h3><span data-i18n="modesTitle">Trois modes de jeu</span></h3>
+  <div class="modes">
+    <article class="card">
+      <div class="led"><img data-img="modeSmash" src="assets/smash-makers.gif" alt="" width="768" height="192" loading="lazy"></div>
+      <h4 data-common="modeSmashTitle">Smash Makers</h4>
+      <p data-i18n="modeSmash">Le duel de raquettes : 11 points avec 2 points d'écart, victoire en 2 sets gagnants.</p>
+    </article>
+    <article class="card">
+      <div class="led"><img data-img="modeHockey" src="assets/smash-hockey.gif" alt="" width="384" height="96" loading="lazy"></div>
+      <h4 data-common="modeHockeyTitle">Smash Hockey</h4>
+      <p data-i18n="modeHockey">Un match au chrono de 3 minutes, réglable, avec un but au centre, des tirs et des parades.</p>
+    </article>
+    <article class="card">
+      <div class="led"><img data-img="modeStrange" src="assets/strange-makers.gif" alt="" width="320" height="80" loading="lazy"></div>
+      <h4 data-common="modeStrangeTitle">Strange Makers</h4>
+      <p data-i18n="modeStrange">Ambiance fantastique : quand l'horloge sonne, les commandes s'inversent pendant 8 secondes.</p>
+    </article>
+  </div>
+  <p class="note"><span data-i18n="modesNote">Animations de l'afficheur LED 128 × 32 du jeu.</span></p>
+
+  <h3><span data-i18n="underTitle">Sous le plateau</span></h3>
+  <div class="tech">
+    <figure class="card pcb">
+      <img data-img="pcb" src="assets/carte-exp1.png" width="1160" height="877" loading="lazy" alt="Implantation de la carte fille EXP1" data-i18n-alt="altPcb">
+      <figcaption><span data-i18n="pcbCaption">Carte fille EXP1, 95,25 × 71 mm, une seule couche de cuivre.</span></figcaption>
+    </figure>
+    <dl class="card parts">
+      <div><dt data-common="skrTitle">SKR Mini E3 V3</dt>
+        <dd data-i18n="skr">Le temps réel : moteurs, codeurs et sécurités. Raquettes et balle à 60 cm/s, avec des rebonds arrondis.</dd></div>
+      <div><dt data-common="espTitle">ESP32-S3</dt>
+        <dd data-i18n="esp">Le jeu : menu, règles, scores, IA, son et afficheur LED. Dialogue avec la SKR à 921 600 bauds.</dd></div>
+      <div><dt><span data-i18n="expTitle">Carte fille EXP1 10 A</span></dt>
+        <dd data-i18n="exp">Le câblage : borniers à vis pour les codeurs, entrée LED 10 A séparée avec fusible, 4 sorties bandeaux.</dd></div>
+    </dl>
+  </div>
+
+  <h4 class="sub"><span data-i18n="protoTitle">Prototype mécanique</span></h4>
+  <figure class="film">
+    <video data-video="proto" controls preload="metadata" playsinline poster="assets/partie-ia-contre-ia.jpg" width="1280" height="720">
+      <source src="assets/partie-ia-contre-ia.mp4" type="video/mp4">
+    </video>
+    <figcaption><span data-i18n="videoCaption">Partie IA contre IA filmée sur la mécanique, sans le meuble (54 s).</span></figcaption>
+  </figure>
+
+  <h3><span data-i18n="filesTitle">Les fichiers pour construire</span></h3>
+  <ul class="files">
+    <li><a href="https://github.com/Boboch49/Smash-Makers" data-link="repo"><b><span data-i18n="fRepo">Dépôt GitHub</span></b><span><span data-i18n="fRepoD">Sources, plans et documentation</span></span></a></li>
+    <li><a href="https://github.com/Boboch49/Smash-Makers/raw/main/Smash-Makers_pieces_imprimees_STL.zip" data-link="stl"><b><span data-i18n="fStl">Pièces 3D (STL)</span></b><span><span data-i18n="fStlD">29 fichiers, ZIP de 5,5 Mo</span></span></a></li>
+    <li><a href="https://github.com/Boboch49/Smash-Makers/raw/main/electronique/carte-fille-exp1-tht/CARTE_EXP1_THT_GERBER.zip" data-link="gerber"><b><span data-i18n="fGerber">Carte EXP1 (Gerber)</span></b><span><span data-i18n="fGerberD">Cuivre, masques et perçages, ZIP</span></span></a></li>
+    <li><a href="https://github.com/Boboch49/Smash-Makers/tree/main/meuble-table-basse" data-link="cabinet"><b><span data-i18n="fTable">Meuble table basse</span></b><span><span data-i18n="fTableD">Plans cotés, DXF pour CNC, notice</span></span></a></li>
+  </ul>
+
+  <figure class="render">
+    <img data-img="table" src="assets/table-salon.jpg" width="1480" height="925" loading="lazy" alt="Table basse Smash Makers noire dans un salon, écran relevé" data-i18n-alt="altTable">
+    <figcaption><span data-i18n="tableCaption">Le meuble prévu, en image de synthèse : la table n'est pas encore fabriquée.</span></figcaption>
+  </figure>
+</section>
+
+<section id="studio" class="wrap studio">
+  <header class="head">
+    <h2 data-common="studioTitle">Smash Makers Studio</h2>
+    <p data-i18n="studioLead">Le logiciel Windows qui règle, teste et prépare la table. Aucune ligne de code à écrire.</p>
+  </header>
+  <div class="cols">
+    <ul class="feats">
+      <li><h3><span data-i18n="tuneT">Régler sans coder</span></h3>
+        <p data-i18n="tuneP">Vitesses, accélérations, règles du jeu et niveau de l'IA se changent dans des cartes claires.</p></li>
+      <li><h3><span data-i18n="calT">Calibrer</span></h3>
+        <p data-i18n="calP">Sens et sensibilité des codeurs en temps réel, mesure automatique de la course de chaque axe.</p></li>
+      <li><h3><span data-i18n="ledT">Tester les LED en direct</span></h3>
+        <p data-i18n="ledP">Les effets du jeu sont simulés par USB, bandeau par bandeau, avant d'être enregistrés.</p></li>
+      <li><h3><span data-i18n="compT">Compiler en 1 clic</span></h3>
+        <p data-i18n="compP">Les programmes des deux cartes sont compilés, puis envoyés par USB ou copiés sur carte SD.</p></li>
+    </ul>
+    <aside class="card dl">
+      <p class="dlt"><span data-i18n="installer">Installateur Windows</span></p>
+      <a class="btn amber" id="telecharger" href="https://github.com/Boboch49/Smash-Makers/releases/download/v2026.12.21/SmashMakersStudio_Setup_2026.12.21.exe" data-link="studio"><span data-i18n="download">Télécharger le Studio</span></a>
+      <p class="fname" id="fichier">SmashMakersStudio_Setup_2026.12.21.exe</p>
+      <p data-i18n="installNote">Le Studio s'installe avec les sources des deux cartes. Connexion Internet requise à la première compilation.</p>
+      <p><a href="https://github.com/Boboch49/Smash-Makers/releases/latest" data-link="release"><span data-i18n="viewRelease">Voir la Release sur GitHub</span></a></p>
+      <p class="lgt"><span data-i18n="langsTitle">10 langues</span></p>
+      <p class="langs" data-common="langsList">Français, English, Español, Deutsch, Italiano, Português, Nederlands, Polski, Türkçe, Русский</p>
+    </aside>
+  </div>
+</section>
+
+<section id="projets" class="wrap" hidden>
+  <h2><span data-i18n="projectsTitle">Autres projets</span></h2>
+  <div id="liste-projets"></div>
+</section>
+
+<section id="createur" class="wrap maker">
+  <h2 data-common="makerName">Cédric Boboch</h2>
+  <div>
+    <p class="quote"><span data-i18n="quote">« Je ne me contente plus de jouer aux jeux des autres… je crée les miens ! »</span></p>
+    <p data-i18n="bio">Créateur, concepteur et développeur d'Arcade Makers et de Smash Makers. Le gamin qui s'émerveillait devant les bornes d'arcade a grandi : ses jouets sont maintenant des moteurs, des courroies, des imprimantes 3D et des matrices LED.</p>
+    <p class="actions">
+      <a class="btn cyan" href="https://github.com/Boboch49" data-link="profile"><span data-i18n="myProfile">Mon profil GitHub</span></a>
+      <a class="btn" href="https://www.facebook.com/groups/1484894498495619" data-link="facebook"><span data-i18n="fbGroup">Groupe Facebook Arcade Makers</span></a>
+    </p>
+  </div>
+</section>
+</main>
+
+<footer class="wrap">
+  <p data-common="copyright">© 2026 Cédric Boboch — Arcade Makers</p>
+  <p><span data-i18n="footer">Projet partagé pour un usage non commercial : <a href="https://github.com/Boboch49/Smash-Makers/blob/main/LICENSE.md">licences</a>. Merci à <a href="https://github.com/TheOnlyBeardedBeast/ping">Márk Polák</a> pour son aide sur la trajectoire de la balle.</span></p>
+  <button type="button" id="admin-ouvrir">Admin</button>
+</footer>
+<script src="script.js?v=5"></script>
+</body>
+</html>
