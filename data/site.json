@@ -73,7 +73,71 @@
    }
   }
  },
- "projects": [],
+ "projects": [
+  {
+   "id": "mechpong",
+   "title": {
+    "fr": "MechPong",
+    "en": "MechPong",
+    "es": "MechPong",
+    "de": "MechPong",
+    "it": "MechPong",
+    "pt": "MechPong",
+    "nl": "MechPong",
+    "pl": "MechPong",
+    "tr": "MechPong",
+    "ru": "MechPong"
+   },
+   "creator": "Márk Polák",
+   "desc": {
+    "fr": "<p>Table de jeu motorisée : la balle et les raquettes sont déplacées par 5 moteurs pas à pas, avec IA, mode démo et score mécanique.</p><p><strong>Matériel :</strong> Raspberry Pi Pico 2 (RP2350) ou Pico (RP2040), drivers DM542T, afficheurs Alfa-Zeta, WAV Trigger.</p><p>Le MechPong Studio (réglages, compilation, téléversement, télémétrie) est inclus dans l'installateur commun Arcade Makers Studio. Licence GPL v3.</p>",
+    "en": "<p>Motorized game table: the ball and paddles are driven by 5 stepper motors, with AI, demo mode and mechanical scoring.</p><p><strong>Hardware:</strong> Raspberry Pi Pico 2 (RP2350) or Pico (RP2040), DM542T drivers, Alfa-Zeta displays, WAV Trigger.</p><p>MechPong Studio (settings, build, upload, telemetry) is included in the common Arcade Makers Studio installer. GPL v3 licence.</p>",
+    "es": "<p>Mesa de juego motorizada: la bola y las palas se mueven con 5 motores paso a paso, con IA, modo demo y marcador mecánico.</p><p><strong>Hardware:</strong> Raspberry Pi Pico 2 (RP2350) o Pico (RP2040), drivers DM542T, marcadores Alfa-Zeta, WAV Trigger.</p><p>MechPong Studio (ajustes, compilación, carga, telemetría) se incluye en el instalador común Arcade Makers Studio. Licencia GPL v3.</p>",
+    "de": "<p>Motorisierter Spieltisch: Ball und Schläger werden von 5 Schrittmotoren bewegt, mit KI, Demomodus und mechanischer Punkteanzeige.</p><p><strong>Hardware:</strong> Raspberry Pi Pico 2 (RP2350) oder Pico (RP2040), DM542T-Treiber, Alfa-Zeta-Anzeigen, WAV Trigger.</p><p>Das MechPong Studio (Einstellungen, Kompilieren, Upload, Telemetrie) ist im gemeinsamen Arcade-Makers-Studio-Installer enthalten. Lizenz GPL v3.</p>",
+    "it": "<p>Tavolo da gioco motorizzato: pallina e racchette sono mosse da 5 motori passo-passo, con IA, modalità demo e punteggio meccanico.</p><p><strong>Hardware:</strong> Raspberry Pi Pico 2 (RP2350) o Pico (RP2040), driver DM542T, display Alfa-Zeta, WAV Trigger.</p><p>Il MechPong Studio (impostazioni, compilazione, caricamento, telemetria) è incluso nell'installer comune Arcade Makers Studio. Licenza GPL v3.</p>",
+    "pt": "<p>Mesa de jogo motorizada: a bola e as raquetes são movidas por 5 motores de passo, com IA, modo demo e placar mecânico.</p><p><strong>Hardware:</strong> Raspberry Pi Pico 2 (RP2350) ou Pico (RP2040), drivers DM542T, placares Alfa-Zeta, WAV Trigger.</p><p>O MechPong Studio (definições, compilação, carregamento, telemetria) está incluído no instalador comum Arcade Makers Studio. Licença GPL v3.</p>",
+    "nl": "<p>Gemotoriseerde speltafel: bal en batjes worden bewogen door 5 stappenmotoren, met AI, demomodus en mechanische scoreweergave.</p><p><strong>Hardware:</strong> Raspberry Pi Pico 2 (RP2350) of Pico (RP2040), DM542T-drivers, Alfa-Zeta-displays, WAV Trigger.</p><p>MechPong Studio (instellingen, compileren, uploaden, telemetrie) zit in het gemeenschappelijke installatieprogramma Arcade Makers Studio. Licentie GPL v3.</p>",
+    "pl": "<p>Zmotoryzowany stół do gry: piłkę i paletki porusza 5 silników krokowych, z SI, trybem demo i mechanicznym wynikiem.</p><p><strong>Sprzęt:</strong> Raspberry Pi Pico 2 (RP2350) lub Pico (RP2040), sterowniki DM542T, wyświetlacze Alfa-Zeta, WAV Trigger.</p><p>MechPong Studio (ustawienia, kompilacja, wgrywanie, telemetria) jest częścią wspólnego instalatora Arcade Makers Studio. Licencja GPL v3.</p>",
+    "tr": "<p>Motorlu oyun masası: top ve raketler 5 adım motoruyla hareket eder; yapay zekâ, demo modu ve mekanik skor göstergesi vardır.</p><p><strong>Donanım:</strong> Raspberry Pi Pico 2 (RP2350) veya Pico (RP2040), DM542T sürücüler, Alfa-Zeta göstergeler, WAV Trigger.</p><p>MechPong Studio (ayarlar, derleme, yükleme, telemetri) ortak Arcade Makers Studio kurulum programına dahildir. GPL v3 lisansı.</p>",
+    "ru": "<p>Моторизованный игровой стол: мяч и ракетки двигают 5 шаговых моторов, есть ИИ, демо-режим и механическое табло.</p><p><strong>Оборудование:</strong> Raspberry Pi Pico 2 (RP2350) или Pico (RP2040), драйверы DM542T, табло Alfa-Zeta, WAV Trigger.</p><p>MechPong Studio (настройки, сборка, загрузка, телеметрия) входит в общий установщик Arcade Makers Studio. Лицензия GPL v3.</p>"
+   },
+   "images": [],
+   "buttons": [
+    {
+     "kind": "download",
+     "label": {
+      "fr": "Installateur Arcade Makers Studio",
+      "en": "Arcade Makers Studio installer",
+      "es": "Instalador Arcade Makers Studio",
+      "de": "Arcade Makers Studio Installer",
+      "it": "Installer Arcade Makers Studio",
+      "pt": "Instalador Arcade Makers Studio",
+      "nl": "Installatieprogramma Arcade Makers Studio",
+      "pl": "Instalator Arcade Makers Studio",
+      "tr": "Arcade Makers Studio kurulumu",
+      "ru": "Установщик Arcade Makers Studio"
+     },
+     "url": "https://github.com/Boboch49/Smash-Makers/releases/download/v2026.12.22/ArcadeMakersStudio_Setup_2026.12.22.exe"
+    },
+    {
+     "kind": "github",
+     "label": {
+      "fr": "Dépôt MechPong sur GitHub",
+      "en": "MechPong repository on GitHub",
+      "es": "Repositorio MechPong en GitHub",
+      "de": "MechPong-Repository auf GitHub",
+      "it": "Repository MechPong su GitHub",
+      "pt": "Repositório MechPong no GitHub",
+      "nl": "MechPong-repository op GitHub",
+      "pl": "Repozytorium MechPong na GitHubie",
+      "tr": "GitHub'da MechPong deposu",
+      "ru": "Репозиторий MechPong на GitHub"
+     },
+     "url": "https://github.com/TheOnlyBeardedBeast/MechPong"
+    }
+   ]
+  }
+ ],
  "texts": {
   "fr": {
    "title": "Arcade Makers — jeux et machines d'arcade DIY par Cédric Boboch",
